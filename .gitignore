@@ -1,0 +1,12 @@
+node_modules/
+.next/
+apps/*/node_modules
+apps/*/.next
+dist/
+build/
+.env
+.env*.local
+apps/*/.env*.local
+npm-cache/
+*.tsbuildinfo
+apps/web/public/models/*.glb

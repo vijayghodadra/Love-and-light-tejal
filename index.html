@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love and Light | 3D Book Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Alex+Brush&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Background Effects -->
+    <div class="stars"></div>
+    <div class="nebula"></div>
+    <div class="vignette"></div>
+
+    <!-- Background Butterflies & Petals -->
+    <div class="falling-petals">
+        <div class="petal">🌸</div>
+        <div class="petal" style="left:20%; animation-delay:2s">🌸</div>
+        <div class="petal" style="left:50%; animation-delay:5s">🌸</div>
+        <div class="petal" style="left:80%; animation-delay:1s">🌸</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Love and Light</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section with 3D Book -->
+        <section class="quote-section" id="home">
+            <div class="scene">
+                <div class="book" id="book">
+                    <!-- Book Spine -->
+                    <div class="spine"></div>
+
+                    <!-- Front Cover -->
+                    <div class="face front-cover">
+                        <div class="page-frame"></div>
+                        <div class="cover-content">
+                            <div class="winged-heart">🕊️💖🕊️</div>
+                            <h1 class="book-title">Magical Moments</h1>
+                            <p class="book-subtitle">A Journey of Love & Light</p>
+                            <div class="author-name">Tejal</div>
+                        </div>
+                    </div>
+
+                    <!-- Page 1: Growth -->
+                    <div class="page page-1">
+                        <div class="front">
+                            <div class="page-frame"></div>
+                            <div class="watercolor-bg left-page"></div>
+                            <div class="page-content-box">
+                                <div class="quote-text">Your soul is a garden</div>
+                                <div class="page-decoration">🌸</div>
+                            </div>
+                        </div>
+                        <div class="back inner-page-left">
+                            <div class="page-frame"></div>
+                            <div class="watercolor-bg right-page"></div>
+                            <div class="page-content-box">
+                                <div class="quote-text">Nurture it with kindness</div>
+                                <div class="page-decoration">�</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Page 2: Wisdom -->
+                    <div class="page page-2">
+                        <div class="front">
+                            <div class="page-frame"></div>
+                            <div class="watercolor-bg left-page"></div>
+                            <div class="page-content-box">
+                                <div class="quote-text">Embrace the divine</div>
+                                <div class="page-decoration">🦋</div>
+                            </div>
+                        </div>
+                        <div class="back inner-page-right">
+                            <div class="page-frame"></div>
+                            <div class="watercolor-bg right-page"></div>
+                            <div class="page-content-box">
+                                <div class="quote-text">The End</div>
+                                <div class="signature">Love & Light</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Back Cover -->
+                    <div class="face back-cover-outer">
+                        <div class="page-frame"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-controls">
+                <button id="toggleBook">OPEN / CLOSE BOOK</button>
+            </div>
+        </section>
+
+        <!-- Scrolling Sections (Restored) -->
+        <section class="quote-section" id="story">
+            <div class="content-card">
+                <div class="lotus-icon">🌿</div>
+                <h2>Our Story</h2>
+                <p>Nurture your spirit with kindness, and watch it soar towards the heavens. Every journey begins with a
+                    single step of love.</p>
+            </div>
+        </section>
+
+        <section class="quote-section" id="gallery">
+            <div class="content-card">
+                <div class="lotus-icon">🌸</div>
+                <h2>Direction</h2>
+                <p>Your heart knows the way. Run in that direction. Inner peace is the compass of the soul.</p>
+            </div>
+        </section>
+
+        <section class="quote-section" id="contact">
+            <div class="content-card">
+                <div class="lotus-icon">💖</div>
+                <h2>Contact</h2>
+                <p>Reach out with love. We are all connected in this beautiful dance of light.</p>
+                <p style="margin-top: 20px;">Email: light@tejal.com</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
